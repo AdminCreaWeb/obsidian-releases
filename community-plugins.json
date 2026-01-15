@@ -18982,5 +18982,12 @@
     "author": "mnaoumov",
     "description": "Adds edit link alias command.",
     "repo": "mnaoumov/obsidian-edit-link-alias"
-  }
+  },
+  {
+  "id": "enhanced-pomodoro-timer",
+  "name": "Enhanced Pomodoro Timer",
+  "author": "Stefan",
+  "description": "A feature-rich Pomodoro timer with Kanban integration, custom schedules, and task tracking",
+  "repo": "AdminCreaWeb/obsidian-enhanced-pomodoro"
+}
 ]
